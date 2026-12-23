@@ -1,32 +1,34 @@
-# React + TypeScript + Vite
+# Divine Occasion
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Bespoke event architecture, spatial design, and editorial coordination website built with React, TypeScript, Vite, and Vanilla CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Style & Spatial Design Lookbooks:** Interactive showcase of 4 signature aesthetics (*Sunlit Courtyard Heritage*, *Architectural Minimalism*, *Candlelit Black-Tie Gala*, and *Coastal Cliffside Editorial*) with click-to-copy color swatches and direct consultation pre-fill.
+- **Event Types & Partnership Tiers:** Detailed scopes for Bespoke Weddings, Corporate Galas & Brand Activations, Milestone Soirées, and Destination Ceremonies.
+- **Curated Portfolio & Case Studies:** Category-filterable portfolio with an interactive Case Study modal covering spatial briefs, atelier details, palettes, and client reflections.
+- **Studio History & Press:** Founder story, interactive 2014–2026 heritage timeline, and editorial press strip.
+- **The Atelier Journal (Blog):** Topic-filterable essays with persistent article bookmarks and a full essay reader modal.
+- **Consultation Booking Studio:** Validated inquiry form pre-filled from selected lookbooks/events with persistent Atelier Dossier confirmation.
 
-## React Compiler
+## Local Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Production Build & Lint
+
+```bash
+npm run build
+npm run lint
+```
+
+## Deploying to Vercel
+
+Includes `vercel.json` configured for Vite static builds and SPA routing:
+
+```bash
+npx vercel --prod
+```
